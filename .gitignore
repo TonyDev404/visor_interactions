@@ -1,0 +1,23 @@
+# ===== ARCHIVOS SENSIBLES =====
+.env
+.env.*
+!.env.example
+
+# ===== BACKEND - PYTHON =====
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+
+# ===== BACKEND - BUILD (PyInstaller) =====
+backend/build/
+backend/dist/
+backend/frontend_build/
+
+# ===== FRONTEND - NODE =====
+frontend/node_modules/
+frontend/.svelte-kit/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
